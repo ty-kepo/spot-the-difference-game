@@ -1,3 +1,13 @@
+// Twin Lanterns — spot the difference. Entry program for the make.fun
+// "Make the best spot the difference game" bounty (December 2026).
+// The game itself lives in game/: three procedurally painted scenes
+// (Lantern Harbour, Garden Market, Aurora Village), 27 registered
+// differences, click-to-ring markers on both pictures, a remaining
+// counter, hints, streaks and a lantern clock. This file hands that
+// game in: it copies game/ and screenshots/ beside it to the output
+// directory and writes the dossier the judge reads, using the vendored
+// make.fun library. Nothing here needs the network or a build step.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
